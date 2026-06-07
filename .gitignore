@@ -1,0 +1,19 @@
+# Build outputs
+bin/
+temp/
+
+# Windows metadata
+*:Zone.Identifier
+Thumbs.db
+Desktop.ini
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# Java
+*.class
+
+# Logs
+*.log

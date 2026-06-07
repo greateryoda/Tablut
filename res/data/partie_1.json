@@ -1,0 +1,188 @@
+{
+    "idPartie": 1,
+    "idJoueurBlanc": "Suédois",
+    "joueurActif": "BLANC",
+    "plateau": [
+        [
+            "VIDE",
+            "VIDE",
+            "VIDE",
+            "NOIRE",
+            "NOIRE",
+            "NOIRE",
+            "VIDE",
+            "VIDE",
+            "VIDE"
+        ],
+        [
+            "VIDE",
+            "VIDE",
+            "VIDE",
+            "VIDE",
+            "NOIRE",
+            "VIDE",
+            "NOIRE",
+            "VIDE",
+            "VIDE"
+        ],
+        [
+            "VIDE",
+            "VIDE",
+            "VIDE",
+            "VIDE",
+            "BLANCHE",
+            "VIDE",
+            "VIDE",
+            "NOIRE",
+            "VIDE"
+        ],
+        [
+            "NOIRE",
+            "VIDE",
+            "VIDE",
+            "VIDE",
+            "BLANCHE",
+            "BLANCHE",
+            "VIDE",
+            "NOIRE",
+            "VIDE"
+        ],
+        [
+            "NOIRE",
+            "NOIRE",
+            "BLANCHE",
+            "BLANCHE",
+            "ROI",
+            "VIDE",
+            "VIDE",
+            "VIDE",
+            "VIDE"
+        ],
+        [
+            "NOIRE",
+            "VIDE",
+            "VIDE",
+            "VIDE",
+            "BLANCHE",
+            "VIDE",
+            "VIDE",
+            "VIDE",
+            "NOIRE"
+        ],
+        [
+            "VIDE",
+            "VIDE",
+            "VIDE",
+            "VIDE",
+            "BLANCHE",
+            "VIDE",
+            "VIDE",
+            "VIDE",
+            "VIDE"
+        ],
+        [
+            "VIDE",
+            "VIDE",
+            "VIDE",
+            "VIDE",
+            "NOIRE",
+            "VIDE",
+            "VIDE",
+            "VIDE",
+            "VIDE"
+        ],
+        [
+            "VIDE",
+            "VIDE",
+            "VIDE",
+            "NOIRE",
+            "NOIRE",
+            "NOIRE",
+            "VIDE",
+            "VIDE",
+            "VIDE"
+        ]
+    ],
+    "coupsAnnules": [],
+    "jeuTermine": false,
+    "idJoueurNoir": "Moscovite",
+    "heurePartie": "2025-05-15 20:10:02",
+    "historiqueCoups": [
+        {
+            "joueurActif": "BLANC",
+            "fromLigne": 4,
+            "pieceDeplacee": "BLANCHE",
+            "toLigne": 1,
+            "fromColonne": 5,
+            "toColonne": 5,
+            "piecesCapturees": []
+        },
+        {
+            "joueurActif": "NOIR",
+            "fromLigne": 4,
+            "pieceDeplacee": "NOIRE",
+            "toLigne": 2,
+            "fromColonne": 7,
+            "toColonne": 7,
+            "piecesCapturees": []
+        },
+        {
+            "joueurActif": "BLANC",
+            "fromLigne": 4,
+            "pieceDeplacee": "BLANCHE",
+            "toLigne": 4,
+            "fromColonne": 6,
+            "toColonne": 7,
+            "piecesCapturees": []
+        },
+        {
+            "joueurActif": "NOIR",
+            "fromLigne": 3,
+            "pieceDeplacee": "NOIRE",
+            "toLigne": 3,
+            "fromColonne": 8,
+            "toColonne": 7,
+            "piecesCapturees": []
+        },
+        {
+            "joueurActif": "BLANC",
+            "fromLigne": 4,
+            "pieceDeplacee": "BLANCHE",
+            "toLigne": 4,
+            "fromColonne": 7,
+            "toColonne": 5,
+            "piecesCapturees": []
+        },
+        {
+            "joueurActif": "NOIR",
+            "fromLigne": 4,
+            "pieceDeplacee": "NOIRE",
+            "toLigne": 4,
+            "fromColonne": 8,
+            "toColonne": 6,
+            "piecesCapturees": []
+        },
+        {
+            "joueurActif": "BLANC",
+            "fromLigne": 4,
+            "pieceDeplacee": "BLANCHE",
+            "toLigne": 3,
+            "fromColonne": 5,
+            "toColonne": 5,
+            "piecesCapturees": []
+        },
+        {
+            "joueurActif": "NOIR",
+            "fromLigne": 4,
+            "pieceDeplacee": "NOIRE",
+            "toLigne": 1,
+            "fromColonne": 6,
+            "toColonne": 6,
+            "piecesCapturees": [{
+                "ligne": 1,
+                "piece": "BLANCHE",
+                "colonne": 5
+            }]
+        }
+    ]
+}

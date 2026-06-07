@@ -1,0 +1,119 @@
+{
+    "idPartie": 5,
+    "idJoueurBlanc": "Suédois",
+    "joueurActif": "NOIR",
+    "plateau": [
+        [
+            "VIDE",
+            "VIDE",
+            "VIDE",
+            "NOIRE",
+            "NOIRE",
+            "NOIRE",
+            "VIDE",
+            "VIDE",
+            "VIDE"
+        ],
+        [
+            "VIDE",
+            "VIDE",
+            "VIDE",
+            "VIDE",
+            "NOIRE",
+            "VIDE",
+            "VIDE",
+            "VIDE",
+            "VIDE"
+        ],
+        [
+            "VIDE",
+            "VIDE",
+            "VIDE",
+            "VIDE",
+            "BLANCHE",
+            "VIDE",
+            "VIDE",
+            "VIDE",
+            "VIDE"
+        ],
+        [
+            "NOIRE",
+            "VIDE",
+            "VIDE",
+            "VIDE",
+            "BLANCHE",
+            "BLANCHE",
+            "VIDE",
+            "VIDE",
+            "NOIRE"
+        ],
+        [
+            "NOIRE",
+            "NOIRE",
+            "BLANCHE",
+            "BLANCHE",
+            "ROI",
+            "VIDE",
+            "BLANCHE",
+            "NOIRE",
+            "NOIRE"
+        ],
+        [
+            "NOIRE",
+            "VIDE",
+            "VIDE",
+            "VIDE",
+            "BLANCHE",
+            "VIDE",
+            "VIDE",
+            "VIDE",
+            "NOIRE"
+        ],
+        [
+            "VIDE",
+            "VIDE",
+            "VIDE",
+            "VIDE",
+            "BLANCHE",
+            "VIDE",
+            "VIDE",
+            "VIDE",
+            "VIDE"
+        ],
+        [
+            "VIDE",
+            "VIDE",
+            "VIDE",
+            "VIDE",
+            "NOIRE",
+            "VIDE",
+            "VIDE",
+            "VIDE",
+            "VIDE"
+        ],
+        [
+            "VIDE",
+            "VIDE",
+            "VIDE",
+            "NOIRE",
+            "NOIRE",
+            "NOIRE",
+            "VIDE",
+            "VIDE",
+            "VIDE"
+        ]
+    ],
+    "coupsAnnules": [],
+    "jeuTermine": false,
+    "idJoueurNoir": "Moscovite",
+    "heurePartie": "2025-05-16 10:12:50",
+    "historiqueCoups": [{
+        "joueurActif": "BLANC",
+        "fromLigne": 4,
+        "pieceDeplacee": "BLANCHE",
+        "toLigne": 3,
+        "fromColonne": 5,
+        "toColonne": 5,
+        "piecesCapturees": []
+    }]
+}

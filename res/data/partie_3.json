@@ -1,0 +1,111 @@
+{
+    "idPartie": 3,
+    "idJoueurBlanc": "Taki",
+    "joueurActif": "BLANC",
+    "plateau": [
+        [
+            "VIDE",
+            "VIDE",
+            "VIDE",
+            "NOIRE",
+            "NOIRE",
+            "NOIRE",
+            "VIDE",
+            "VIDE",
+            "VIDE"
+        ],
+        [
+            "VIDE",
+            "VIDE",
+            "VIDE",
+            "VIDE",
+            "NOIRE",
+            "VIDE",
+            "VIDE",
+            "VIDE",
+            "VIDE"
+        ],
+        [
+            "VIDE",
+            "VIDE",
+            "VIDE",
+            "VIDE",
+            "BLANCHE",
+            "VIDE",
+            "VIDE",
+            "VIDE",
+            "VIDE"
+        ],
+        [
+            "NOIRE",
+            "VIDE",
+            "VIDE",
+            "VIDE",
+            "BLANCHE",
+            "VIDE",
+            "VIDE",
+            "VIDE",
+            "NOIRE"
+        ],
+        [
+            "NOIRE",
+            "NOIRE",
+            "BLANCHE",
+            "BLANCHE",
+            "ROI",
+            "BLANCHE",
+            "BLANCHE",
+            "NOIRE",
+            "NOIRE"
+        ],
+        [
+            "NOIRE",
+            "VIDE",
+            "VIDE",
+            "VIDE",
+            "BLANCHE",
+            "VIDE",
+            "VIDE",
+            "VIDE",
+            "NOIRE"
+        ],
+        [
+            "VIDE",
+            "VIDE",
+            "VIDE",
+            "VIDE",
+            "BLANCHE",
+            "VIDE",
+            "VIDE",
+            "VIDE",
+            "VIDE"
+        ],
+        [
+            "VIDE",
+            "VIDE",
+            "VIDE",
+            "VIDE",
+            "NOIRE",
+            "VIDE",
+            "VIDE",
+            "VIDE",
+            "VIDE"
+        ],
+        [
+            "VIDE",
+            "VIDE",
+            "VIDE",
+            "NOIRE",
+            "NOIRE",
+            "NOIRE",
+            "VIDE",
+            "VIDE",
+            "VIDE"
+        ]
+    ],
+    "coupsAnnules": [],
+    "jeuTermine": false,
+    "idJoueurNoir": "IA (Facile)",
+    "heurePartie": "2025-05-15 20:42:52",
+    "historiqueCoups": []
+}

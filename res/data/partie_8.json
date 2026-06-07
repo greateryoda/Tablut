@@ -1,0 +1,1006 @@
+{
+    "idPartie": 8,
+    "idJoueurBlanc": "Suédois",
+    "joueurActif": "BLANC",
+    "plateau": [
+        [
+            "VIDE",
+            "VIDE",
+            "NOIRE",
+            "VIDE",
+            "VIDE",
+            "VIDE",
+            "VIDE",
+            "NOIRE",
+            "VIDE"
+        ],
+        [
+            "VIDE",
+            "VIDE",
+            "VIDE",
+            "NOIRE",
+            "VIDE",
+            "VIDE",
+            "VIDE",
+            "VIDE",
+            "VIDE"
+        ],
+        [
+            "VIDE",
+            "NOIRE",
+            "VIDE",
+            "VIDE",
+            "VIDE",
+            "NOIRE",
+            "NOIRE",
+            "NOIRE",
+            "VIDE"
+        ],
+        [
+            "VIDE",
+            "VIDE",
+            "VIDE",
+            "NOIRE",
+            "BLANCHE",
+            "BLANCHE",
+            "VIDE",
+            "BLANCHE",
+            "VIDE"
+        ],
+        [
+            "VIDE",
+            "VIDE",
+            "NOIRE",
+            "BLANCHE",
+            "ROI",
+            "VIDE",
+            "VIDE",
+            "VIDE",
+            "VIDE"
+        ],
+        [
+            "NOIRE",
+            "VIDE",
+            "VIDE",
+            "BLANCHE",
+            "VIDE",
+            "BLANCHE",
+            "VIDE",
+            "BLANCHE",
+            "VIDE"
+        ],
+        [
+            "VIDE",
+            "VIDE",
+            "VIDE",
+            "VIDE",
+            "BLANCHE",
+            "VIDE",
+            "VIDE",
+            "VIDE",
+            "VIDE"
+        ],
+        [
+            "VIDE",
+            "VIDE",
+            "NOIRE",
+            "VIDE",
+            "VIDE",
+            "VIDE",
+            "VIDE",
+            "VIDE",
+            "VIDE"
+        ],
+        [
+            "VIDE",
+            "NOIRE",
+            "VIDE",
+            "VIDE",
+            "VIDE",
+            "VIDE",
+            "NOIRE",
+            "VIDE",
+            "VIDE"
+        ]
+    ],
+    "coupsAnnules": [],
+    "jeuTermine": false,
+    "idJoueurNoir": "Moscovite",
+    "heurePartie": "2025-06-01 13:20:30",
+    "historiqueCoups": [
+        {
+            "joueurActif": "BLANC",
+            "fromLigne": 3,
+            "pieceDeplacee": "BLANCHE",
+            "toLigne": 3,
+            "fromColonne": 4,
+            "toColonne": 5,
+            "piecesCapturees": []
+        },
+        {
+            "joueurActif": "NOIR",
+            "fromLigne": 0,
+            "pieceDeplacee": "NOIRE",
+            "toLigne": 2,
+            "fromColonne": 5,
+            "toColonne": 5,
+            "piecesCapturees": []
+        },
+        {
+            "joueurActif": "BLANC",
+            "fromLigne": 4,
+            "pieceDeplacee": "BLANCHE",
+            "toLigne": 1,
+            "fromColonne": 6,
+            "toColonne": 6,
+            "piecesCapturees": []
+        },
+        {
+            "joueurActif": "NOIR",
+            "fromLigne": 3,
+            "pieceDeplacee": "NOIRE",
+            "toLigne": 3,
+            "fromColonne": 0,
+            "toColonne": 3,
+            "piecesCapturees": []
+        },
+        {
+            "joueurActif": "BLANC",
+            "fromLigne": 4,
+            "pieceDeplacee": "BLANCHE",
+            "toLigne": 3,
+            "fromColonne": 2,
+            "toColonne": 2,
+            "piecesCapturees": []
+        },
+        {
+            "joueurActif": "NOIR",
+            "fromLigne": 1,
+            "pieceDeplacee": "NOIRE",
+            "toLigne": 1,
+            "fromColonne": 4,
+            "toColonne": 5,
+            "piecesCapturees": []
+        },
+        {
+            "joueurActif": "BLANC",
+            "fromLigne": 2,
+            "pieceDeplacee": "BLANCHE",
+            "toLigne": 3,
+            "fromColonne": 4,
+            "toColonne": 4,
+            "piecesCapturees": [{
+                "ligne": 3,
+                "piece": "NOIRE",
+                "colonne": 3
+            }]
+        },
+        {
+            "joueurActif": "NOIR",
+            "fromLigne": 5,
+            "pieceDeplacee": "NOIRE",
+            "toLigne": 5,
+            "fromColonne": 0,
+            "toColonne": 3,
+            "piecesCapturees": []
+        },
+        {
+            "joueurActif": "BLANC",
+            "fromLigne": 3,
+            "pieceDeplacee": "BLANCHE",
+            "toLigne": 5,
+            "fromColonne": 2,
+            "toColonne": 2,
+            "piecesCapturees": [{
+                "ligne": 5,
+                "piece": "NOIRE",
+                "colonne": 3
+            }]
+        },
+        {
+            "joueurActif": "NOIR",
+            "fromLigne": 8,
+            "pieceDeplacee": "NOIRE",
+            "toLigne": 6,
+            "fromColonne": 3,
+            "toColonne": 3,
+            "piecesCapturees": []
+        },
+        {
+            "joueurActif": "BLANC",
+            "fromLigne": 5,
+            "pieceDeplacee": "BLANCHE",
+            "toLigne": 6,
+            "fromColonne": 2,
+            "toColonne": 2,
+            "piecesCapturees": [{
+                "ligne": 6,
+                "piece": "NOIRE",
+                "colonne": 3
+            }]
+        },
+        {
+            "joueurActif": "NOIR",
+            "fromLigne": 0,
+            "pieceDeplacee": "NOIRE",
+            "toLigne": 0,
+            "fromColonne": 3,
+            "toColonne": 2,
+            "piecesCapturees": []
+        },
+        {
+            "joueurActif": "BLANC",
+            "fromLigne": 5,
+            "pieceDeplacee": "BLANCHE",
+            "toLigne": 5,
+            "fromColonne": 4,
+            "toColonne": 3,
+            "piecesCapturees": []
+        },
+        {
+            "joueurActif": "NOIR",
+            "fromLigne": 1,
+            "pieceDeplacee": "NOIRE",
+            "toLigne": 1,
+            "fromColonne": 5,
+            "toColonne": 3,
+            "piecesCapturees": []
+        },
+        {
+            "joueurActif": "BLANC",
+            "fromLigne": 4,
+            "pieceDeplacee": "BLANCHE",
+            "toLigne": 5,
+            "fromColonne": 5,
+            "toColonne": 5,
+            "piecesCapturees": []
+        },
+        {
+            "joueurActif": "NOIR",
+            "fromLigne": 0,
+            "pieceDeplacee": "NOIRE",
+            "toLigne": 0,
+            "fromColonne": 4,
+            "toColonne": 7,
+            "piecesCapturees": []
+        },
+        {
+            "joueurActif": "BLANC",
+            "fromLigne": 5,
+            "pieceDeplacee": "BLANCHE",
+            "toLigne": 5,
+            "fromColonne": 5,
+            "toColonne": 7,
+            "piecesCapturees": []
+        },
+        {
+            "joueurActif": "NOIR",
+            "fromLigne": 3,
+            "pieceDeplacee": "NOIRE",
+            "toLigne": 3,
+            "fromColonne": 8,
+            "toColonne": 6,
+            "piecesCapturees": []
+        },
+        {
+            "joueurActif": "BLANC",
+            "fromLigne": 5,
+            "pieceDeplacee": "BLANCHE",
+            "toLigne": 5,
+            "fromColonne": 7,
+            "toColonne": 5,
+            "piecesCapturees": []
+        },
+        {
+            "joueurActif": "NOIR",
+            "fromLigne": 4,
+            "pieceDeplacee": "NOIRE",
+            "toLigne": 2,
+            "fromColonne": 7,
+            "toColonne": 7,
+            "piecesCapturees": []
+        },
+        {
+            "joueurActif": "BLANC",
+            "fromLigne": 6,
+            "pieceDeplacee": "BLANCHE",
+            "toLigne": 6,
+            "fromColonne": 4,
+            "toColonne": 7,
+            "piecesCapturees": []
+        },
+        {
+            "joueurActif": "NOIR",
+            "fromLigne": 3,
+            "pieceDeplacee": "NOIRE",
+            "toLigne": 2,
+            "fromColonne": 6,
+            "toColonne": 6,
+            "piecesCapturees": []
+        },
+        {
+            "joueurActif": "BLANC",
+            "fromLigne": 6,
+            "pieceDeplacee": "BLANCHE",
+            "toLigne": 3,
+            "fromColonne": 7,
+            "toColonne": 7,
+            "piecesCapturees": []
+        },
+        {
+            "joueurActif": "NOIR",
+            "fromLigne": 4,
+            "pieceDeplacee": "NOIRE",
+            "toLigne": 8,
+            "fromColonne": 1,
+            "toColonne": 1,
+            "piecesCapturees": []
+        },
+        {
+            "joueurActif": "BLANC",
+            "fromLigne": 6,
+            "pieceDeplacee": "BLANCHE",
+            "toLigne": 6,
+            "fromColonne": 2,
+            "toColonne": 3,
+            "piecesCapturees": []
+        },
+        {
+            "joueurActif": "NOIR",
+            "fromLigne": 7,
+            "pieceDeplacee": "NOIRE",
+            "toLigne": 7,
+            "fromColonne": 4,
+            "toColonne": 2,
+            "piecesCapturees": []
+        },
+        {
+            "joueurActif": "BLANC",
+            "fromLigne": 5,
+            "pieceDeplacee": "BLANCHE",
+            "toLigne": 5,
+            "fromColonne": 5,
+            "toColonne": 7,
+            "piecesCapturees": []
+        },
+        {
+            "joueurActif": "NOIR",
+            "fromLigne": 8,
+            "pieceDeplacee": "NOIRE",
+            "toLigne": 8,
+            "fromColonne": 5,
+            "toColonne": 6,
+            "piecesCapturees": []
+        },
+        {
+            "joueurActif": "BLANC",
+            "fromLigne": 6,
+            "pieceDeplacee": "BLANCHE",
+            "toLigne": 6,
+            "fromColonne": 3,
+            "toColonne": 4,
+            "piecesCapturees": []
+        },
+        {
+            "joueurActif": "NOIR",
+            "fromLigne": 8,
+            "pieceDeplacee": "NOIRE",
+            "toLigne": 8,
+            "fromColonne": 4,
+            "toColonne": 3,
+            "piecesCapturees": []
+        },
+        {
+            "joueurActif": "BLANC",
+            "fromLigne": 6,
+            "pieceDeplacee": "BLANCHE",
+            "toLigne": 6,
+            "fromColonne": 4,
+            "toColonne": 5,
+            "piecesCapturees": []
+        },
+        {
+            "joueurActif": "NOIR",
+            "fromLigne": 8,
+            "pieceDeplacee": "NOIRE",
+            "toLigne": 6,
+            "fromColonne": 3,
+            "toColonne": 3,
+            "piecesCapturees": []
+        },
+        {
+            "joueurActif": "BLANC",
+            "fromLigne": 6,
+            "pieceDeplacee": "BLANCHE",
+            "toLigne": 6,
+            "fromColonne": 5,
+            "toColonne": 4,
+            "piecesCapturees": []
+        },
+        {
+            "joueurActif": "NOIR",
+            "fromLigne": 6,
+            "pieceDeplacee": "NOIRE",
+            "toLigne": 6,
+            "fromColonne": 3,
+            "toColonne": 2,
+            "piecesCapturees": []
+        },
+        {
+            "joueurActif": "BLANC",
+            "fromLigne": 6,
+            "pieceDeplacee": "BLANCHE",
+            "toLigne": 6,
+            "fromColonne": 4,
+            "toColonne": 3,
+            "piecesCapturees": []
+        },
+        {
+            "joueurActif": "NOIR",
+            "fromLigne": 6,
+            "pieceDeplacee": "NOIRE",
+            "toLigne": 4,
+            "fromColonne": 2,
+            "toColonne": 2,
+            "piecesCapturees": []
+        },
+        {
+            "joueurActif": "BLANC",
+            "fromLigne": 6,
+            "pieceDeplacee": "BLANCHE",
+            "toLigne": 6,
+            "fromColonne": 3,
+            "toColonne": 4,
+            "piecesCapturees": []
+        },
+        {
+            "joueurActif": "NOIR",
+            "fromLigne": 4,
+            "pieceDeplacee": "NOIRE",
+            "toLigne": 4,
+            "fromColonne": 8,
+            "toColonne": 6,
+            "piecesCapturees": []
+        },
+        {
+            "joueurActif": "BLANC",
+            "fromLigne": 6,
+            "pieceDeplacee": "BLANCHE",
+            "toLigne": 6,
+            "fromColonne": 4,
+            "toColonne": 5,
+            "piecesCapturees": []
+        },
+        {
+            "joueurActif": "NOIR",
+            "fromLigne": 4,
+            "pieceDeplacee": "NOIRE",
+            "toLigne": 7,
+            "fromColonne": 6,
+            "toColonne": 6,
+            "piecesCapturees": []
+        },
+        {
+            "joueurActif": "BLANC",
+            "fromLigne": 6,
+            "pieceDeplacee": "BLANCHE",
+            "toLigne": 6,
+            "fromColonne": 5,
+            "toColonne": 4,
+            "piecesCapturees": []
+        },
+        {
+            "joueurActif": "NOIR",
+            "fromLigne": 7,
+            "pieceDeplacee": "NOIRE",
+            "toLigne": 7,
+            "fromColonne": 6,
+            "toColonne": 3,
+            "piecesCapturees": []
+        },
+        {
+            "joueurActif": "BLANC",
+            "fromLigne": 6,
+            "pieceDeplacee": "BLANCHE",
+            "toLigne": 6,
+            "fromColonne": 4,
+            "toColonne": 5,
+            "piecesCapturees": []
+        },
+        {
+            "joueurActif": "NOIR",
+            "fromLigne": 4,
+            "pieceDeplacee": "NOIRE",
+            "toLigne": 3,
+            "fromColonne": 2,
+            "toColonne": 2,
+            "piecesCapturees": []
+        },
+        {
+            "joueurActif": "BLANC",
+            "fromLigne": 6,
+            "pieceDeplacee": "BLANCHE",
+            "toLigne": 6,
+            "fromColonne": 5,
+            "toColonne": 4,
+            "piecesCapturees": []
+        },
+        {
+            "joueurActif": "NOIR",
+            "fromLigne": 3,
+            "pieceDeplacee": "NOIRE",
+            "toLigne": 3,
+            "fromColonne": 2,
+            "toColonne": 3,
+            "piecesCapturees": []
+        },
+        {
+            "joueurActif": "BLANC",
+            "fromLigne": 6,
+            "pieceDeplacee": "BLANCHE",
+            "toLigne": 6,
+            "fromColonne": 4,
+            "toColonne": 5,
+            "piecesCapturees": []
+        },
+        {
+            "joueurActif": "NOIR",
+            "fromLigne": 7,
+            "pieceDeplacee": "NOIRE",
+            "toLigne": 4,
+            "fromColonne": 2,
+            "toColonne": 2,
+            "piecesCapturees": []
+        },
+        {
+            "joueurActif": "BLANC",
+            "fromLigne": 6,
+            "pieceDeplacee": "BLANCHE",
+            "toLigne": 6,
+            "fromColonne": 5,
+            "toColonne": 4,
+            "piecesCapturees": []
+        },
+        {
+            "joueurActif": "NOIR",
+            "fromLigne": 7,
+            "pieceDeplacee": "NOIRE",
+            "toLigne": 7,
+            "fromColonne": 3,
+            "toColonne": 2,
+            "piecesCapturees": []
+        },
+        {
+            "joueurActif": "BLANC",
+            "fromLigne": 6,
+            "pieceDeplacee": "BLANCHE",
+            "toLigne": 7,
+            "fromColonne": 4,
+            "toColonne": 4,
+            "piecesCapturees": []
+        },
+        {
+            "joueurActif": "NOIR",
+            "fromLigne": 8,
+            "pieceDeplacee": "NOIRE",
+            "toLigne": 8,
+            "fromColonne": 6,
+            "toColonne": 5,
+            "piecesCapturees": []
+        },
+        {
+            "joueurActif": "BLANC",
+            "fromLigne": 5,
+            "pieceDeplacee": "BLANCHE",
+            "toLigne": 5,
+            "fromColonne": 7,
+            "toColonne": 6,
+            "piecesCapturees": []
+        },
+        {
+            "joueurActif": "NOIR",
+            "fromLigne": 8,
+            "pieceDeplacee": "NOIRE",
+            "toLigne": 8,
+            "fromColonne": 5,
+            "toColonne": 6,
+            "piecesCapturees": []
+        },
+        {
+            "joueurActif": "BLANC",
+            "fromLigne": 5,
+            "pieceDeplacee": "BLANCHE",
+            "toLigne": 5,
+            "fromColonne": 6,
+            "toColonne": 7,
+            "piecesCapturees": []
+        },
+        {
+            "joueurActif": "NOIR",
+            "fromLigne": 8,
+            "pieceDeplacee": "NOIRE",
+            "toLigne": 8,
+            "fromColonne": 6,
+            "toColonne": 5,
+            "piecesCapturees": []
+        },
+        {
+            "joueurActif": "BLANC",
+            "fromLigne": 7,
+            "pieceDeplacee": "BLANCHE",
+            "toLigne": 5,
+            "fromColonne": 4,
+            "toColonne": 4,
+            "piecesCapturees": []
+        },
+        {
+            "joueurActif": "NOIR",
+            "fromLigne": 8,
+            "pieceDeplacee": "NOIRE",
+            "toLigne": 8,
+            "fromColonne": 5,
+            "toColonne": 6,
+            "piecesCapturees": []
+        },
+        {
+            "joueurActif": "BLANC",
+            "fromLigne": 5,
+            "pieceDeplacee": "BLANCHE",
+            "toLigne": 6,
+            "fromColonne": 3,
+            "toColonne": 3,
+            "piecesCapturees": []
+        },
+        {
+            "joueurActif": "NOIR",
+            "fromLigne": 8,
+            "pieceDeplacee": "NOIRE",
+            "toLigne": 8,
+            "fromColonne": 6,
+            "toColonne": 5,
+            "piecesCapturees": []
+        },
+        {
+            "joueurActif": "BLANC",
+            "fromLigne": 5,
+            "pieceDeplacee": "BLANCHE",
+            "toLigne": 6,
+            "fromColonne": 4,
+            "toColonne": 4,
+            "piecesCapturees": []
+        },
+        {
+            "joueurActif": "NOIR",
+            "fromLigne": 8,
+            "pieceDeplacee": "NOIRE",
+            "toLigne": 8,
+            "fromColonne": 5,
+            "toColonne": 6,
+            "piecesCapturees": []
+        },
+        {
+            "joueurActif": "BLANC",
+            "fromLigne": 6,
+            "pieceDeplacee": "BLANCHE",
+            "toLigne": 5,
+            "fromColonne": 3,
+            "toColonne": 3,
+            "piecesCapturees": []
+        },
+        {
+            "joueurActif": "NOIR",
+            "fromLigne": 4,
+            "pieceDeplacee": "NOIRE",
+            "toLigne": 5,
+            "fromColonne": 0,
+            "toColonne": 0,
+            "piecesCapturees": []
+        },
+        {
+            "joueurActif": "BLANC",
+            "fromLigne": 1,
+            "pieceDeplacee": "BLANCHE",
+            "toLigne": 1,
+            "fromColonne": 6,
+            "toColonne": 8,
+            "piecesCapturees": []
+        },
+        {
+            "joueurActif": "NOIR",
+            "fromLigne": 5,
+            "pieceDeplacee": "NOIRE",
+            "toLigne": 6,
+            "fromColonne": 8,
+            "toColonne": 8,
+            "piecesCapturees": []
+        },
+        {
+            "joueurActif": "BLANC",
+            "fromLigne": 1,
+            "pieceDeplacee": "BLANCHE",
+            "toLigne": 4,
+            "fromColonne": 8,
+            "toColonne": 8,
+            "piecesCapturees": []
+        },
+        {
+            "joueurActif": "NOIR",
+            "fromLigne": 6,
+            "pieceDeplacee": "NOIRE",
+            "toLigne": 5,
+            "fromColonne": 8,
+            "toColonne": 8,
+            "piecesCapturees": []
+        },
+        {
+            "joueurActif": "BLANC",
+            "fromLigne": 4,
+            "pieceDeplacee": "BLANCHE",
+            "toLigne": 4,
+            "fromColonne": 8,
+            "toColonne": 5,
+            "piecesCapturees": []
+        },
+        {
+            "joueurActif": "NOIR",
+            "fromLigne": 5,
+            "pieceDeplacee": "NOIRE",
+            "toLigne": 6,
+            "fromColonne": 8,
+            "toColonne": 8,
+            "piecesCapturees": []
+        },
+        {
+            "joueurActif": "BLANC",
+            "fromLigne": 4,
+            "pieceDeplacee": "BLANCHE",
+            "toLigne": 6,
+            "fromColonne": 5,
+            "toColonne": 5,
+            "piecesCapturees": []
+        },
+        {
+            "joueurActif": "NOIR",
+            "fromLigne": 6,
+            "pieceDeplacee": "NOIRE",
+            "toLigne": 7,
+            "fromColonne": 8,
+            "toColonne": 8,
+            "piecesCapturees": []
+        },
+        {
+            "joueurActif": "BLANC",
+            "fromLigne": 6,
+            "pieceDeplacee": "BLANCHE",
+            "toLigne": 7,
+            "fromColonne": 4,
+            "toColonne": 4,
+            "piecesCapturees": []
+        },
+        {
+            "joueurActif": "NOIR",
+            "fromLigne": 8,
+            "pieceDeplacee": "NOIRE",
+            "toLigne": 2,
+            "fromColonne": 1,
+            "toColonne": 1,
+            "piecesCapturees": []
+        },
+        {
+            "joueurActif": "BLANC",
+            "fromLigne": 7,
+            "pieceDeplacee": "BLANCHE",
+            "toLigne": 6,
+            "fromColonne": 4,
+            "toColonne": 4,
+            "piecesCapturees": []
+        },
+        {
+            "joueurActif": "NOIR",
+            "fromLigne": 7,
+            "pieceDeplacee": "NOIRE",
+            "toLigne": 7,
+            "fromColonne": 8,
+            "toColonne": 3,
+            "piecesCapturees": []
+        },
+        {
+            "joueurActif": "BLANC",
+            "fromLigne": 6,
+            "pieceDeplacee": "BLANCHE",
+            "toLigne": 7,
+            "fromColonne": 4,
+            "toColonne": 4,
+            "piecesCapturees": []
+        },
+        {
+            "joueurActif": "NOIR",
+            "fromLigne": 7,
+            "pieceDeplacee": "NOIRE",
+            "toLigne": 8,
+            "fromColonne": 3,
+            "toColonne": 3,
+            "piecesCapturees": []
+        },
+        {
+            "joueurActif": "BLANC",
+            "fromLigne": 7,
+            "pieceDeplacee": "BLANCHE",
+            "toLigne": 6,
+            "fromColonne": 4,
+            "toColonne": 4,
+            "piecesCapturees": []
+        },
+        {
+            "joueurActif": "NOIR",
+            "fromLigne": 8,
+            "pieceDeplacee": "NOIRE",
+            "toLigne": 8,
+            "fromColonne": 3,
+            "toColonne": 1,
+            "piecesCapturees": []
+        },
+        {
+            "joueurActif": "BLANC",
+            "fromLigne": 6,
+            "pieceDeplacee": "BLANCHE",
+            "toLigne": 5,
+            "fromColonne": 5,
+            "toColonne": 5,
+            "piecesCapturees": []
+        },
+        {
+            "joueurActif": "NOIR",
+            "fromLigne": 8,
+            "pieceDeplacee": "NOIRE",
+            "toLigne": 8,
+            "fromColonne": 6,
+            "toColonne": 5,
+            "piecesCapturees": []
+        },
+        {
+            "joueurActif": "BLANC",
+            "fromLigne": 6,
+            "pieceDeplacee": "BLANCHE",
+            "toLigne": 5,
+            "fromColonne": 4,
+            "toColonne": 4,
+            "piecesCapturees": []
+        },
+        {
+            "joueurActif": "NOIR",
+            "fromLigne": 8,
+            "pieceDeplacee": "NOIRE",
+            "toLigne": 8,
+            "fromColonne": 5,
+            "toColonne": 6,
+            "piecesCapturees": []
+        },
+        {
+            "joueurActif": "BLANC",
+            "fromLigne": 5,
+            "pieceDeplacee": "BLANCHE",
+            "toLigne": 6,
+            "fromColonne": 4,
+            "toColonne": 4,
+            "piecesCapturees": []
+        },
+        {
+            "joueurActif": "NOIR",
+            "fromLigne": 7,
+            "pieceDeplacee": "NOIRE",
+            "toLigne": 7,
+            "fromColonne": 2,
+            "toColonne": 0,
+            "piecesCapturees": []
+        },
+        {
+            "joueurActif": "BLANC",
+            "fromLigne": 5,
+            "pieceDeplacee": "BLANCHE",
+            "toLigne": 5,
+            "fromColonne": 5,
+            "toColonne": 6,
+            "piecesCapturees": []
+        },
+        {
+            "joueurActif": "NOIR",
+            "fromLigne": 7,
+            "pieceDeplacee": "NOIRE",
+            "toLigne": 7,
+            "fromColonne": 0,
+            "toColonne": 2,
+            "piecesCapturees": []
+        },
+        {
+            "joueurActif": "BLANC",
+            "fromLigne": 5,
+            "pieceDeplacee": "BLANCHE",
+            "toLigne": 5,
+            "fromColonne": 6,
+            "toColonne": 5,
+            "piecesCapturees": []
+        },
+        {
+            "joueurActif": "NOIR",
+            "fromLigne": 8,
+            "pieceDeplacee": "NOIRE",
+            "toLigne": 6,
+            "fromColonne": 1,
+            "toColonne": 1,
+            "piecesCapturees": []
+        },
+        {
+            "joueurActif": "BLANC",
+            "fromLigne": 5,
+            "pieceDeplacee": "BLANCHE",
+            "toLigne": 6,
+            "fromColonne": 3,
+            "toColonne": 3,
+            "piecesCapturees": []
+        },
+        {
+            "joueurActif": "NOIR",
+            "fromLigne": 6,
+            "pieceDeplacee": "NOIRE",
+            "toLigne": 7,
+            "fromColonne": 1,
+            "toColonne": 1,
+            "piecesCapturees": []
+        },
+        {
+            "joueurActif": "BLANC",
+            "fromLigne": 6,
+            "pieceDeplacee": "BLANCHE",
+            "toLigne": 5,
+            "fromColonne": 4,
+            "toColonne": 4,
+            "piecesCapturees": []
+        },
+        {
+            "joueurActif": "NOIR",
+            "fromLigne": 7,
+            "pieceDeplacee": "NOIRE",
+            "toLigne": 7,
+            "fromColonne": 1,
+            "toColonne": 0,
+            "piecesCapturees": []
+        },
+        {
+            "joueurActif": "BLANC",
+            "fromLigne": 6,
+            "pieceDeplacee": "BLANCHE",
+            "toLigne": 5,
+            "fromColonne": 3,
+            "toColonne": 3,
+            "piecesCapturees": []
+        },
+        {
+            "joueurActif": "NOIR",
+            "fromLigne": 7,
+            "pieceDeplacee": "NOIRE",
+            "toLigne": 7,
+            "fromColonne": 0,
+            "toColonne": 1,
+            "piecesCapturees": []
+        },
+        {
+            "joueurActif": "BLANC",
+            "fromLigne": 5,
+            "pieceDeplacee": "BLANCHE",
+            "toLigne": 6,
+            "fromColonne": 4,
+            "toColonne": 4,
+            "piecesCapturees": []
+        },
+        {
+            "joueurActif": "NOIR",
+            "fromLigne": 7,
+            "pieceDeplacee": "NOIRE",
+            "toLigne": 8,
+            "fromColonne": 1,
+            "toColonne": 1,
+            "piecesCapturees": []
+        }
+    ]
+}

@@ -1,0 +1,139 @@
+{
+    "idPartie": 4,
+    "idJoueurBlanc": "IA (Facile)",
+    "joueurActif": "NOIR",
+    "plateau": [
+        [
+            "VIDE",
+            "VIDE",
+            "VIDE",
+            "NOIRE",
+            "NOIRE",
+            "NOIRE",
+            "VIDE",
+            "VIDE",
+            "VIDE"
+        ],
+        [
+            "VIDE",
+            "VIDE",
+            "VIDE",
+            "VIDE",
+            "NOIRE",
+            "VIDE",
+            "VIDE",
+            "VIDE",
+            "VIDE"
+        ],
+        [
+            "VIDE",
+            "VIDE",
+            "VIDE",
+            "VIDE",
+            "BLANCHE",
+            "BLANCHE",
+            "VIDE",
+            "VIDE",
+            "VIDE"
+        ],
+        [
+            "NOIRE",
+            "VIDE",
+            "VIDE",
+            "VIDE",
+            "BLANCHE",
+            "VIDE",
+            "VIDE",
+            "NOIRE",
+            "VIDE"
+        ],
+        [
+            "NOIRE",
+            "NOIRE",
+            "BLANCHE",
+            "VIDE",
+            "ROI",
+            "VIDE",
+            "BLANCHE",
+            "NOIRE",
+            "NOIRE"
+        ],
+        [
+            "NOIRE",
+            "VIDE",
+            "VIDE",
+            "BLANCHE",
+            "BLANCHE",
+            "VIDE",
+            "VIDE",
+            "VIDE",
+            "NOIRE"
+        ],
+        [
+            "VIDE",
+            "VIDE",
+            "VIDE",
+            "VIDE",
+            "BLANCHE",
+            "VIDE",
+            "VIDE",
+            "VIDE",
+            "VIDE"
+        ],
+        [
+            "VIDE",
+            "VIDE",
+            "VIDE",
+            "VIDE",
+            "NOIRE",
+            "VIDE",
+            "VIDE",
+            "VIDE",
+            "VIDE"
+        ],
+        [
+            "VIDE",
+            "VIDE",
+            "VIDE",
+            "NOIRE",
+            "NOIRE",
+            "NOIRE",
+            "VIDE",
+            "VIDE",
+            "VIDE"
+        ]
+    ],
+    "coupsAnnules": [],
+    "jeuTermine": false,
+    "idJoueurNoir": "Taki",
+    "heurePartie": "2025-05-15 21:05:15",
+    "historiqueCoups": [
+        {
+            "joueurActif": "BLANC",
+            "fromLigne": 4,
+            "pieceDeplacee": "BLANCHE",
+            "toLigne": 5,
+            "fromColonne": 3,
+            "toColonne": 3,
+            "piecesCapturees": []
+        },
+        {
+            "joueurActif": "NOIR",
+            "fromLigne": 3,
+            "pieceDeplacee": "NOIRE",
+            "toLigne": 3,
+            "fromColonne": 8,
+            "toColonne": 7,
+            "piecesCapturees": []
+        },
+        {
+            "joueurActif": "BLANC",
+            "fromLigne": 4,
+            "pieceDeplacee": "BLANCHE",
+            "toLigne": 2,
+            "fromColonne": 5,
+            "toColonne": 5,
+            "piecesCapturees": []
+        }
+    ]
+}
